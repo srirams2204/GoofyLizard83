@@ -1,0 +1,600 @@
+INFO: kbplacer_plugin_action.py:73: Plugin version: 0.15
+INFO: kbplacer_plugin_action.py:74: Python version: '3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]'
+INFO: kbplacer_plugin_action.py:75: KiCad version: 9.0.7 with 4.2.1 gtk3 (phoenix) wxWidgets 3.2.4
+INFO: kbplacer_dialog.py:689: Language: en
+INFO: kbplacer_plugin_action.py:83: GUI state: {"layout_path": "/home/sriram/Downloads/keyboard-layout.json", "key_distance": [19.05, 19.05], "key_info": {"annotation_format": "SW{}", "position_option": "Default", "position": {"x": 0.0, "y": 0.0, "orientation": 0.0, "side": "Front"}, "template_path": "", "start_index": 1}, "enable_diode_placement": true, "route_switches_with_diodes": false, "optimize_diodes_orientation": false, "diode_info": {"annotation_format": "D{}", "position_option": "Default", "position": {"x": 5.08, "y": 3.03, "orientation": 90.0, "side": "Back"}, "template_path": "", "start_index": -1}, "additional_elements": [{"annotation_format": "ST{}", "position_option": "Custom", "position": {"x": 0.0, "y": 0.0, "orientation": 0.0, "side": "Front"}, "template_path": "", "start_index": -1}], "route_rows_and_columns": false, "template_path": "", "generate_outline": true, "outline_delta": 10.0}
+DEBUG: key_placer.py:141: Switches by nets: defaultdict(<class 'list'>, {frozenset({'GND', 'Net-(R6-Pad1)'}): ['SW84'], frozenset({'R6', 'C16'}): ['SW83'], frozenset({'C15', 'R6'}): ['SW82'], frozenset({'R6', 'C14'}): ['SW81'], frozenset({'C12', 'R6'}): ['SW80'], frozenset({'R6', 'C10'}): ['SW79'], frozenset({'C9', 'R6'}): ['SW78'], frozenset({'C6', 'R6'}): ['SW77'], frozenset({'R6', 'C3'}): ['SW76'], frozenset({'R6', 'C2'}): ['SW75'], frozenset({'C1', 'R6'}): ['SW74'], frozenset({'R5', 'C15'}): ['SW73'], frozenset({'R5', 'C12'}): ['SW72'], frozenset({'R5', 'C11'}): ['SW71'], frozenset({'R5', 'C10'}): ['SW70'], frozenset({'R5', 'C9'}): ['SW69'], frozenset({'R5', 'C8'}): ['SW68'], frozenset({'R5', 'C7'}): ['SW67'], frozenset({'R5', 'C6'}): ['SW66'], frozenset({'C5', 'R5'}): ['SW65'], frozenset({'R5', 'C4'}): ['SW64'], frozenset({'R5', 'C3'}): ['SW63'], frozenset({'R5', 'C2'}): ['SW62'], frozenset({'C1', 'R5'}): ['SW61'], frozenset({'C13', 'R4'}): ['SW60'], frozenset({'R4', 'C12'}): ['SW59'], frozenset({'R4', 'C11'}): ['SW58'], frozenset({'R4', 'C10'}): ['SW57'], frozenset({'C9', 'R4'}): ['SW56'], frozenset({'C8', 'R4'}): ['SW55'], frozenset({'C7', 'R4'}): ['SW54'], frozenset({'C6', 'R4'}): ['SW53'], frozenset({'C5', 'R4'}): ['SW52'], frozenset({'R4', 'C4'}): ['SW51'], frozenset({'R4', 'C3'}): ['SW50'], frozenset({'R4', 'C2'}): ['SW49'], frozenset({'C1', 'R4'}): ['SW48'], frozenset({'C16', 'R3'}): ['SW47'], frozenset({'C15', 'R3'}): ['SW46'], frozenset({'C14', 'R3'}): ['SW45'], frozenset({'C13', 'R3'}): ['SW44'], frozenset({'C12', 'R3'}): ['SW43'], frozenset({'C11', 'R3'}): ['SW42'], frozenset({'C10', 'R3'}): ['SW41'], frozenset({'C9', 'R3'}): ['SW40'], frozenset({'C8', 'R3'}): ['SW39'], frozenset({'C7', 'R3'}): ['SW38'], frozenset({'C6', 'R3'}): ['SW37'], frozenset({'C5', 'R3'}): ['SW36'], frozenset({'C4', 'R3'}): ['SW35'], frozenset({'C3', 'R3'}): ['SW34'], frozenset({'C2', 'R3'}): ['SW33'], frozenset({'C1', 'R3'}): ['SW32'], frozenset({'R2', 'C16'}): ['SW31'], frozenset({'C15', 'R2'}): ['SW30'], frozenset({'R2', 'C14'}): ['SW29'], frozenset({'C13', 'R2'}): ['SW28'], frozenset({'C12', 'R2'}): ['SW27'], frozenset({'R2', 'C11'}): ['SW26'], frozenset({'C10', 'R2'}): ['SW25'], frozenset({'C9', 'R2'}): ['SW24'], frozenset({'C8', 'R2'}): ['SW23'], frozenset({'C7', 'R2'}): ['SW22'], frozenset({'C6', 'R2'}): ['SW21'], frozenset({'C5', 'R2'}): ['SW20'], frozenset({'C4', 'R2'}): ['SW19'], frozenset({'C3', 'R2'}): ['SW18'], frozenset({'C2', 'R2'}): ['SW17'], frozenset({'C1', 'R2'}): ['SW16'], frozenset({'R1', 'C16'}): ['SW15'], frozenset({'R1', 'C15'}): ['SW14'], frozenset({'C13', 'R1'}): ['SW13'], frozenset({'R1', 'C12'}): ['SW12'], frozenset({'R1', 'C11'}): ['SW11'], frozenset({'R1', 'C10'}): ['SW10'], frozenset({'C9', 'R1'}): ['SW9'], frozenset({'C8', 'R1'}): ['SW8'], frozenset({'C7', 'R1'}): ['SW7'], frozenset({'C6', 'R1'}): ['SW6'], frozenset({'C5', 'R1'}): ['SW5'], frozenset({'R1', 'C4'}): ['SW4'], frozenset({'R1', 'C3'}): ['SW3'], frozenset({'R1', 'C2'}): ['SW2'], frozenset({'C1', 'R1'}): ['SW1']})
+DEBUG: key_placer.py:145: Diodes by switch: {'SW83': ['D83'], 'SW82': ['D82'], 'SW81': ['D81'], 'SW80': ['D80'], 'SW79': ['D79'], 'SW78': ['D78'], 'SW77': ['D77'], 'SW76': ['D76'], 'SW75': ['D75'], 'SW74': ['D74'], 'SW73': ['D73'], 'SW72': ['D72'], 'SW71': ['D71'], 'SW70': ['D70'], 'SW69': ['D69'], 'SW68': ['D68'], 'SW67': ['D67'], 'SW66': ['D66'], 'SW65': ['D65'], 'SW64': ['D64'], 'SW63': ['D63'], 'SW62': ['D62'], 'SW61': ['D61'], 'SW60': ['D60'], 'SW59': ['D59'], 'SW58': ['D58'], 'SW57': ['D57'], 'SW56': ['D56'], 'SW55': ['D55'], 'SW54': ['D54'], 'SW53': ['D53'], 'SW52': ['D52'], 'SW51': ['D51'], 'SW50': ['D50'], 'SW49': ['D49'], 'SW48': ['D48'], 'SW47': ['D47'], 'SW46': ['D46'], 'SW45': ['D45'], 'SW44': ['D44'], 'SW43': ['D43'], 'SW42': ['D42'], 'SW41': ['D41'], 'SW40': ['D40'], 'SW39': ['D39'], 'SW38': ['D38'], 'SW37': ['D37'], 'SW36': ['D36'], 'SW35': ['D35'], 'SW34': ['D34'], 'SW33': ['D33'], 'SW32': ['D32'], 'SW31': ['D31'], 'SW30': ['D30'], 'SW29': ['D29'], 'SW28': ['D28'], 'SW27': ['D27'], 'SW26': ['D26'], 'SW25': ['D25'], 'SW24': ['D24'], 'SW23': ['D23'], 'SW22': ['D22'], 'SW21': ['D21'], 'SW20': ['D20'], 'SW19': ['D19'], 'SW18': ['D18'], 'SW17': ['D17'], 'SW16': ['D16'], 'SW15': ['D15'], 'SW14': ['D14'], 'SW13': ['D13'], 'SW12': ['D12'], 'SW11': ['D11'], 'SW10': ['D10'], 'SW9': ['D9'], 'SW8': ['D8'], 'SW7': ['D7'], 'SW6': ['D6'], 'SW5': ['D5'], 'SW4': ['D4'], 'SW3': ['D3'], 'SW2': ['D2'], 'SW1': ['D1']}
+INFO: kle_serial.py:1016: User layout: [{'name': 'Ansi_104_87k', 'author': 'Sriram.S', 'notes': 'this is default ansi_104 layout but without the number pad keys'}, ['Esc', {'x': 0.25}, 'F1', 'F2', 'F3', 'F4', {'x': 0.25}, 'F5', 'F6', 'F7', 'F8', {'x': 0.25}, 'F9', 'F10', 'F11', 'F12', {'x': 1.5}, 'PrtSc', 'Scroll Lock'], [{'y': 0.25}, '~\n`', '!\n1', '@\n2', '#\n3', '$\n4', '%\n5', '^\n6', '&\n7', '*\n8', '(\n9', ')\n0', '_\n-', '+\n=', {'w': 2}, 'Backspace', {'x': 0.25}, 'Insert', 'Home'], [{'w2': 1.5}, 'Tab', {'x': 0.5}, 'Q', 'W', 'E', 'R', 'T', 'Y', 'U', 'I', 'O', 'P', '{\n[', '}\n]', {'w': 1.5}, '|\n\\', {'x': 0.25}, 'Delete', 'End'], [{'w': 1.75}, 'Caps Lock', 'A', 'S', 'D', 'F', 'G', 'H', 'J', 'K', 'L', ':\n;', '"\n\'', {'w': 2.25}, 'Enter'], [{'w': 2.25}, 'Shift', 'Z', 'X', 'C', 'V', 'B', 'N', 'M', '<\n,', '>\n.', '?\n/', {'w': 2.75}, 'Shift', {'x': 0.25}, '↑'], [{'w': 1.25}, 'Ctrl', {'w': 1.25}, 'Win', {'w': 1.25}, 'Alt', {'a': 7, 'w': 6.25}, '', {'a': 4, 'w': 1.25}, 'Alt', {'w': 1.25}, 'Fn', {'w': 1.25}, 'Ctrl', {'x': 0.5}, '←', '↓', '→']]
+DEBUG: key_placer.py:751: Using key 1U distance: (19.05, 19.05) mm
+DEBUG: key_placer.py:757: Layout offset: (28575000, 28575000)
+DEBUG: kle_serial.py:1110: Layout with: x_ortholinear_keys=20, y_ortholinear_keys=15, rotated_keys=0, encoders=0, iso_enters=0 and unrecognized_shape_keys=1
+DEBUG: kle_serial.py:1135: Layout tagged: [<KeyboardTag.ROW_STAGGERED: 2>, <KeyboardTag.WITH_UNRECOGNIZED_KEY_SHAPE: 6>]
+DEBUG: board_modifier.py:94: Setting SW1 footprint position: (38100000, 38100000)
+DEBUG: board_modifier.py:94: Setting SW2 footprint position: (61912500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW3 footprint position: (80962500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW4 footprint position: (100012500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW5 footprint position: (119062500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW6 footprint position: (142875000, 38100000)
+DEBUG: board_modifier.py:94: Setting SW7 footprint position: (161925000, 38100000)
+DEBUG: board_modifier.py:94: Setting SW8 footprint position: (180975000, 38100000)
+DEBUG: board_modifier.py:94: Setting SW9 footprint position: (200025000, 38100000)
+DEBUG: board_modifier.py:94: Setting SW10 footprint position: (223837500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW11 footprint position: (242887500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW12 footprint position: (261937500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW13 footprint position: (280987500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW14 footprint position: (328612500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW15 footprint position: (347662500, 38100000)
+DEBUG: board_modifier.py:94: Setting SW16 footprint position: (38100000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW17 footprint position: (57150000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW18 footprint position: (76200000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW19 footprint position: (95250000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW20 footprint position: (114300000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW21 footprint position: (133350000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW22 footprint position: (152400000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW23 footprint position: (171450000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW24 footprint position: (190500000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW25 footprint position: (209550000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW26 footprint position: (228600000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW27 footprint position: (247650000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW28 footprint position: (266700000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW29 footprint position: (295275000, 61912500)
+DEBUG: board_modifier.py:94: Setting SW30 footprint position: (328612500, 61912500)
+DEBUG: board_modifier.py:94: Setting SW31 footprint position: (347662500, 61912500)
+DEBUG: board_modifier.py:94: Setting SW32 footprint position: (38100000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW33 footprint position: (66675000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW34 footprint position: (85725000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW35 footprint position: (104775000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW36 footprint position: (123825000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW37 footprint position: (142875000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW38 footprint position: (161925000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW39 footprint position: (180975000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW40 footprint position: (200025000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW41 footprint position: (219075000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW42 footprint position: (238125000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW43 footprint position: (257175000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW44 footprint position: (276225000, 80962500)
+DEBUG: board_modifier.py:94: Setting SW45 footprint position: (300037500, 80962500)
+DEBUG: board_modifier.py:94: Setting SW46 footprint position: (328612500, 80962500)
+DEBUG: board_modifier.py:94: Setting SW47 footprint position: (347662500, 80962500)
+DEBUG: board_modifier.py:94: Setting SW48 footprint position: (45243750, 100012500)
+DEBUG: board_modifier.py:94: Setting SW49 footprint position: (71437500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW50 footprint position: (90487500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW51 footprint position: (109537500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW52 footprint position: (128587500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW53 footprint position: (147637500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW54 footprint position: (166687500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW55 footprint position: (185737500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW56 footprint position: (204787500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW57 footprint position: (223837500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW58 footprint position: (242887500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW59 footprint position: (261937500, 100012500)
+DEBUG: board_modifier.py:94: Setting SW60 footprint position: (292893750, 100012500)
+DEBUG: board_modifier.py:94: Setting SW61 footprint position: (50006250, 119062500)
+DEBUG: board_modifier.py:94: Setting SW62 footprint position: (80962500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW63 footprint position: (100012500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW64 footprint position: (119062500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW65 footprint position: (138112500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW66 footprint position: (157162500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW67 footprint position: (176212500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW68 footprint position: (195262500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW69 footprint position: (214312500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW70 footprint position: (233362500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW71 footprint position: (252412500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW72 footprint position: (288131250, 119062500)
+DEBUG: board_modifier.py:94: Setting SW73 footprint position: (328612500, 119062500)
+DEBUG: board_modifier.py:94: Setting SW74 footprint position: (40481250, 138112500)
+DEBUG: board_modifier.py:94: Setting SW75 footprint position: (64293750, 138112500)
+DEBUG: board_modifier.py:94: Setting SW76 footprint position: (88106250, 138112500)
+DEBUG: board_modifier.py:94: Setting SW77 footprint position: (159543750, 138112500)
+DEBUG: board_modifier.py:94: Setting SW78 footprint position: (230981250, 138112500)
+DEBUG: board_modifier.py:94: Setting SW79 footprint position: (254793750, 138112500)
+DEBUG: board_modifier.py:94: Setting SW80 footprint position: (278606250, 138112500)
+DEBUG: board_modifier.py:94: Setting SW81 footprint position: (309562500, 138112500)
+DEBUG: board_modifier.py:94: Setting SW82 footprint position: (328612500, 138112500)
+DEBUG: board_modifier.py:94: Setting SW83 footprint position: (347662500, 138112500)
+INFO: key_placer.py:1123: Diode info: [ElementInfo(annotation_format='D{}', position_option=<PositionOption.DEFAULT: 'Default'>, position=ElementPosition(x=5.08, y=3.03, orientation=90.0, side=<Side.BACK: 'Back'>), template_path='', start_index=-1)]
+DEBUG: board_modifier.py:107: Getting SW1 footprint position: (38100000, 38100000)
+DEBUG: board_modifier.py:94: Setting D1 footprint position: (43180000, 41130000)
+DEBUG: board_modifier.py:107: Getting SW2 footprint position: (61912500, 38100000)
+DEBUG: board_modifier.py:94: Setting D2 footprint position: (66992500, 41130000)
+DEBUG: board_modifier.py:107: Getting SW3 footprint position: (80962500, 38100000)
+DEBUG: board_modifier.py:94: Setting D3 footprint position: (86042500, 41130000)
+DEBUG: board_modifier.py:107: Getting SW4 footprint position: (100012500, 38100000)
+DEBUG: board_modifier.py:94: Setting D4 footprint position: (105092500, 41130000)
+DEBUG: board_modifier.py:107: Getting SW5 footprint position: (119062500, 38100000)
+DEBUG: board_modifier.py:94: Setting D5 footprint position: (124142500, 41130000)
+DEBUG: board_modifier.py:107: Getting SW6 footprint position: (142875000, 38100000)
+DEBUG: board_modifier.py:94: Setting D6 footprint position: (147955000, 41130000)
+DEBUG: board_modifier.py:107: Getting SW7 footprint position: (161925000, 38100000)
+DEBUG: board_modifier.py:94: Setting D7 footprint position: (167005000, 41130000)
+DEBUG: board_modifier.py:107: Getting SW8 footprint position: (180975000, 38100000)
+DEBUG: board_modifier.py:94: Setting D8 footprint position: (186055000, 41130000)
+DEBUG: board_modifier.py:107: Getting SW9 footprint position: (200025000, 38100000)
+DEBUG: board_modifier.py:94: Setting D9 footprint position: (205105000, 41130000)
+DEBUG: board_modifier.py:107: Getting SW10 footprint position: (223837500, 38100000)
+DEBUG: board_modifier.py:94: Setting D10 footprint position: (228917500, 41130000)
+DEBUG: board_modifier.py:107: Getting SW11 footprint position: (242887500, 38100000)
+DEBUG: board_modifier.py:94: Setting D11 footprint position: (247967500, 41130000)
+DEBUG: board_modifier.py:107: Getting SW12 footprint position: (261937500, 38100000)
+DEBUG: board_modifier.py:94: Setting D12 footprint position: (267017500, 41130000)
+DEBUG: board_modifier.py:107: Getting SW13 footprint position: (280987500, 38100000)
+DEBUG: board_modifier.py:94: Setting D13 footprint position: (286067500, 41130000)
+DEBUG: board_modifier.py:107: Getting SW14 footprint position: (328612500, 38100000)
+DEBUG: board_modifier.py:94: Setting D14 footprint position: (333692500, 41130000)
+DEBUG: board_modifier.py:107: Getting SW15 footprint position: (347662500, 38100000)
+DEBUG: board_modifier.py:94: Setting D15 footprint position: (352742500, 41130000)
+DEBUG: board_modifier.py:107: Getting SW16 footprint position: (38100000, 61912500)
+DEBUG: board_modifier.py:94: Setting D16 footprint position: (43180000, 64942500)
+DEBUG: board_modifier.py:107: Getting SW17 footprint position: (57150000, 61912500)
+DEBUG: board_modifier.py:94: Setting D17 footprint position: (62230000, 64942500)
+DEBUG: board_modifier.py:107: Getting SW18 footprint position: (76200000, 61912500)
+DEBUG: board_modifier.py:94: Setting D18 footprint position: (81280000, 64942500)
+DEBUG: board_modifier.py:107: Getting SW19 footprint position: (95250000, 61912500)
+DEBUG: board_modifier.py:94: Setting D19 footprint position: (100330000, 64942500)
+DEBUG: board_modifier.py:107: Getting SW20 footprint position: (114300000, 61912500)
+DEBUG: board_modifier.py:94: Setting D20 footprint position: (119380000, 64942500)
+DEBUG: board_modifier.py:107: Getting SW21 footprint position: (133350000, 61912500)
+DEBUG: board_modifier.py:94: Setting D21 footprint position: (138430000, 64942500)
+DEBUG: board_modifier.py:107: Getting SW22 footprint position: (152400000, 61912500)
+DEBUG: board_modifier.py:94: Setting D22 footprint position: (157480000, 64942500)
+DEBUG: board_modifier.py:107: Getting SW23 footprint position: (171450000, 61912500)
+DEBUG: board_modifier.py:94: Setting D23 footprint position: (176530000, 64942500)
+DEBUG: board_modifier.py:107: Getting SW24 footprint position: (190500000, 61912500)
+DEBUG: board_modifier.py:94: Setting D24 footprint position: (195580000, 64942500)
+DEBUG: board_modifier.py:107: Getting SW25 footprint position: (209550000, 61912500)
+DEBUG: board_modifier.py:94: Setting D25 footprint position: (214630000, 64942500)
+DEBUG: board_modifier.py:107: Getting SW26 footprint position: (228600000, 61912500)
+DEBUG: board_modifier.py:94: Setting D26 footprint position: (233680000, 64942500)
+DEBUG: board_modifier.py:107: Getting SW27 footprint position: (247650000, 61912500)
+DEBUG: board_modifier.py:94: Setting D27 footprint position: (252730000, 64942500)
+DEBUG: board_modifier.py:107: Getting SW28 footprint position: (266700000, 61912500)
+DEBUG: board_modifier.py:94: Setting D28 footprint position: (271780000, 64942500)
+DEBUG: board_modifier.py:107: Getting SW29 footprint position: (295275000, 61912500)
+DEBUG: board_modifier.py:94: Setting D29 footprint position: (300355000, 64942500)
+DEBUG: board_modifier.py:107: Getting SW30 footprint position: (328612500, 61912500)
+DEBUG: board_modifier.py:94: Setting D30 footprint position: (333692500, 64942500)
+DEBUG: board_modifier.py:107: Getting SW31 footprint position: (347662500, 61912500)
+DEBUG: board_modifier.py:94: Setting D31 footprint position: (352742500, 64942500)
+DEBUG: board_modifier.py:107: Getting SW32 footprint position: (38100000, 80962500)
+DEBUG: board_modifier.py:94: Setting D32 footprint position: (43180000, 83992500)
+DEBUG: board_modifier.py:107: Getting SW33 footprint position: (66675000, 80962500)
+DEBUG: board_modifier.py:94: Setting D33 footprint position: (71755000, 83992500)
+DEBUG: board_modifier.py:107: Getting SW34 footprint position: (85725000, 80962500)
+DEBUG: board_modifier.py:94: Setting D34 footprint position: (90805000, 83992500)
+DEBUG: board_modifier.py:107: Getting SW35 footprint position: (104775000, 80962500)
+DEBUG: board_modifier.py:94: Setting D35 footprint position: (109855000, 83992500)
+DEBUG: board_modifier.py:107: Getting SW36 footprint position: (123825000, 80962500)
+DEBUG: board_modifier.py:94: Setting D36 footprint position: (128905000, 83992500)
+DEBUG: board_modifier.py:107: Getting SW37 footprint position: (142875000, 80962500)
+DEBUG: board_modifier.py:94: Setting D37 footprint position: (147955000, 83992500)
+DEBUG: board_modifier.py:107: Getting SW38 footprint position: (161925000, 80962500)
+DEBUG: board_modifier.py:94: Setting D38 footprint position: (167005000, 83992500)
+DEBUG: board_modifier.py:107: Getting SW39 footprint position: (180975000, 80962500)
+DEBUG: board_modifier.py:94: Setting D39 footprint position: (186055000, 83992500)
+DEBUG: board_modifier.py:107: Getting SW40 footprint position: (200025000, 80962500)
+DEBUG: board_modifier.py:94: Setting D40 footprint position: (205105000, 83992500)
+DEBUG: board_modifier.py:107: Getting SW41 footprint position: (219075000, 80962500)
+DEBUG: board_modifier.py:94: Setting D41 footprint position: (224155000, 83992500)
+DEBUG: board_modifier.py:107: Getting SW42 footprint position: (238125000, 80962500)
+DEBUG: board_modifier.py:94: Setting D42 footprint position: (243205000, 83992500)
+DEBUG: board_modifier.py:107: Getting SW43 footprint position: (257175000, 80962500)
+DEBUG: board_modifier.py:94: Setting D43 footprint position: (262255000, 83992500)
+DEBUG: board_modifier.py:107: Getting SW44 footprint position: (276225000, 80962500)
+DEBUG: board_modifier.py:94: Setting D44 footprint position: (281305000, 83992500)
+DEBUG: board_modifier.py:107: Getting SW45 footprint position: (300037500, 80962500)
+DEBUG: board_modifier.py:94: Setting D45 footprint position: (305117500, 83992500)
+DEBUG: board_modifier.py:107: Getting SW46 footprint position: (328612500, 80962500)
+DEBUG: board_modifier.py:94: Setting D46 footprint position: (333692500, 83992500)
+DEBUG: board_modifier.py:107: Getting SW47 footprint position: (347662500, 80962500)
+DEBUG: board_modifier.py:94: Setting D47 footprint position: (352742500, 83992500)
+DEBUG: board_modifier.py:107: Getting SW48 footprint position: (45243750, 100012500)
+DEBUG: board_modifier.py:94: Setting D48 footprint position: (50323750, 103042500)
+DEBUG: board_modifier.py:107: Getting SW49 footprint position: (71437500, 100012500)
+DEBUG: board_modifier.py:94: Setting D49 footprint position: (76517500, 103042500)
+DEBUG: board_modifier.py:107: Getting SW50 footprint position: (90487500, 100012500)
+DEBUG: board_modifier.py:94: Setting D50 footprint position: (95567500, 103042500)
+DEBUG: board_modifier.py:107: Getting SW51 footprint position: (109537500, 100012500)
+DEBUG: board_modifier.py:94: Setting D51 footprint position: (114617500, 103042500)
+DEBUG: board_modifier.py:107: Getting SW52 footprint position: (128587500, 100012500)
+DEBUG: board_modifier.py:94: Setting D52 footprint position: (133667500, 103042500)
+DEBUG: board_modifier.py:107: Getting SW53 footprint position: (147637500, 100012500)
+DEBUG: board_modifier.py:94: Setting D53 footprint position: (152717500, 103042500)
+DEBUG: board_modifier.py:107: Getting SW54 footprint position: (166687500, 100012500)
+DEBUG: board_modifier.py:94: Setting D54 footprint position: (171767500, 103042500)
+DEBUG: board_modifier.py:107: Getting SW55 footprint position: (185737500, 100012500)
+DEBUG: board_modifier.py:94: Setting D55 footprint position: (190817500, 103042500)
+DEBUG: board_modifier.py:107: Getting SW56 footprint position: (204787500, 100012500)
+DEBUG: board_modifier.py:94: Setting D56 footprint position: (209867500, 103042500)
+DEBUG: board_modifier.py:107: Getting SW57 footprint position: (223837500, 100012500)
+DEBUG: board_modifier.py:94: Setting D57 footprint position: (228917500, 103042500)
+DEBUG: board_modifier.py:107: Getting SW58 footprint position: (242887500, 100012500)
+DEBUG: board_modifier.py:94: Setting D58 footprint position: (247967500, 103042500)
+DEBUG: board_modifier.py:107: Getting SW59 footprint position: (261937500, 100012500)
+DEBUG: board_modifier.py:94: Setting D59 footprint position: (267017500, 103042500)
+DEBUG: board_modifier.py:107: Getting SW60 footprint position: (292893750, 100012500)
+DEBUG: board_modifier.py:94: Setting D60 footprint position: (297973750, 103042500)
+DEBUG: board_modifier.py:107: Getting SW61 footprint position: (50006250, 119062500)
+DEBUG: board_modifier.py:94: Setting D61 footprint position: (55086250, 122092500)
+DEBUG: board_modifier.py:107: Getting SW62 footprint position: (80962500, 119062500)
+DEBUG: board_modifier.py:94: Setting D62 footprint position: (86042500, 122092500)
+DEBUG: board_modifier.py:107: Getting SW63 footprint position: (100012500, 119062500)
+DEBUG: board_modifier.py:94: Setting D63 footprint position: (105092500, 122092500)
+DEBUG: board_modifier.py:107: Getting SW64 footprint position: (119062500, 119062500)
+DEBUG: board_modifier.py:94: Setting D64 footprint position: (124142500, 122092500)
+DEBUG: board_modifier.py:107: Getting SW65 footprint position: (138112500, 119062500)
+DEBUG: board_modifier.py:94: Setting D65 footprint position: (143192500, 122092500)
+DEBUG: board_modifier.py:107: Getting SW66 footprint position: (157162500, 119062500)
+DEBUG: board_modifier.py:94: Setting D66 footprint position: (162242500, 122092500)
+DEBUG: board_modifier.py:107: Getting SW67 footprint position: (176212500, 119062500)
+DEBUG: board_modifier.py:94: Setting D67 footprint position: (181292500, 122092500)
+DEBUG: board_modifier.py:107: Getting SW68 footprint position: (195262500, 119062500)
+DEBUG: board_modifier.py:94: Setting D68 footprint position: (200342500, 122092500)
+DEBUG: board_modifier.py:107: Getting SW69 footprint position: (214312500, 119062500)
+DEBUG: board_modifier.py:94: Setting D69 footprint position: (219392500, 122092500)
+DEBUG: board_modifier.py:107: Getting SW70 footprint position: (233362500, 119062500)
+DEBUG: board_modifier.py:94: Setting D70 footprint position: (238442500, 122092500)
+DEBUG: board_modifier.py:107: Getting SW71 footprint position: (252412500, 119062500)
+DEBUG: board_modifier.py:94: Setting D71 footprint position: (257492500, 122092500)
+DEBUG: board_modifier.py:107: Getting SW72 footprint position: (288131250, 119062500)
+DEBUG: board_modifier.py:94: Setting D72 footprint position: (293211250, 122092500)
+DEBUG: board_modifier.py:107: Getting SW73 footprint position: (328612500, 119062500)
+DEBUG: board_modifier.py:94: Setting D73 footprint position: (333692500, 122092500)
+DEBUG: board_modifier.py:107: Getting SW74 footprint position: (40481250, 138112500)
+DEBUG: board_modifier.py:94: Setting D74 footprint position: (45561250, 141142500)
+DEBUG: board_modifier.py:107: Getting SW75 footprint position: (64293750, 138112500)
+DEBUG: board_modifier.py:94: Setting D75 footprint position: (69373750, 141142500)
+DEBUG: board_modifier.py:107: Getting SW76 footprint position: (88106250, 138112500)
+DEBUG: board_modifier.py:94: Setting D76 footprint position: (93186250, 141142500)
+DEBUG: board_modifier.py:107: Getting SW77 footprint position: (159543750, 138112500)
+DEBUG: board_modifier.py:94: Setting D77 footprint position: (164623750, 141142500)
+DEBUG: board_modifier.py:107: Getting SW78 footprint position: (230981250, 138112500)
+DEBUG: board_modifier.py:94: Setting D78 footprint position: (236061250, 141142500)
+DEBUG: board_modifier.py:107: Getting SW79 footprint position: (254793750, 138112500)
+DEBUG: board_modifier.py:94: Setting D79 footprint position: (259873750, 141142500)
+DEBUG: board_modifier.py:107: Getting SW80 footprint position: (278606250, 138112500)
+DEBUG: board_modifier.py:94: Setting D80 footprint position: (283686250, 141142500)
+DEBUG: board_modifier.py:107: Getting SW81 footprint position: (309562500, 138112500)
+DEBUG: board_modifier.py:94: Setting D81 footprint position: (314642500, 141142500)
+DEBUG: board_modifier.py:107: Getting SW82 footprint position: (328612500, 138112500)
+DEBUG: board_modifier.py:94: Setting D82 footprint position: (333692500, 141142500)
+DEBUG: board_modifier.py:107: Getting SW83 footprint position: (347662500, 138112500)
+DEBUG: board_modifier.py:94: Setting D83 footprint position: (352742500, 141142500)
+DEBUG: board_modifier.py:107: Getting SW84 footprint position: (477315000, 233430000)
+DEBUG: key_placer.py:887: Placing additional elements for SW84
+DEBUG: board_modifier.py:107: Getting SW84 footprint position: (477315000, 233430000)
+DEBUG: board_modifier.py:84: Searching for optional ST84 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW83
+DEBUG: board_modifier.py:107: Getting SW83 footprint position: (347662500, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST83 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW82
+DEBUG: board_modifier.py:107: Getting SW82 footprint position: (328612500, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST82 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW81
+DEBUG: board_modifier.py:107: Getting SW81 footprint position: (309562500, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST81 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW80
+DEBUG: board_modifier.py:107: Getting SW80 footprint position: (278606250, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST80 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW79
+DEBUG: board_modifier.py:107: Getting SW79 footprint position: (254793750, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST79 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW78
+DEBUG: board_modifier.py:107: Getting SW78 footprint position: (230981250, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST78 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW77
+DEBUG: board_modifier.py:107: Getting SW77 footprint position: (159543750, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST77 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW76
+DEBUG: board_modifier.py:107: Getting SW76 footprint position: (88106250, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST76 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW75
+DEBUG: board_modifier.py:107: Getting SW75 footprint position: (64293750, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST75 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW74
+DEBUG: board_modifier.py:107: Getting SW74 footprint position: (40481250, 138112500)
+DEBUG: board_modifier.py:84: Searching for optional ST74 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW73
+DEBUG: board_modifier.py:107: Getting SW73 footprint position: (328612500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST73 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW72
+DEBUG: board_modifier.py:107: Getting SW72 footprint position: (288131250, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST72 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW71
+DEBUG: board_modifier.py:107: Getting SW71 footprint position: (252412500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST71 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW70
+DEBUG: board_modifier.py:107: Getting SW70 footprint position: (233362500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST70 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW69
+DEBUG: board_modifier.py:107: Getting SW69 footprint position: (214312500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST69 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW68
+DEBUG: board_modifier.py:107: Getting SW68 footprint position: (195262500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST68 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW67
+DEBUG: board_modifier.py:107: Getting SW67 footprint position: (176212500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST67 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW66
+DEBUG: board_modifier.py:107: Getting SW66 footprint position: (157162500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST66 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW65
+DEBUG: board_modifier.py:107: Getting SW65 footprint position: (138112500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST65 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW64
+DEBUG: board_modifier.py:107: Getting SW64 footprint position: (119062500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST64 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW63
+DEBUG: board_modifier.py:107: Getting SW63 footprint position: (100012500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST63 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW62
+DEBUG: board_modifier.py:107: Getting SW62 footprint position: (80962500, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST62 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW61
+DEBUG: board_modifier.py:107: Getting SW61 footprint position: (50006250, 119062500)
+DEBUG: board_modifier.py:84: Searching for optional ST61 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW60
+DEBUG: board_modifier.py:107: Getting SW60 footprint position: (292893750, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST60 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW59
+DEBUG: board_modifier.py:107: Getting SW59 footprint position: (261937500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST59 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW58
+DEBUG: board_modifier.py:107: Getting SW58 footprint position: (242887500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST58 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW57
+DEBUG: board_modifier.py:107: Getting SW57 footprint position: (223837500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST57 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW56
+DEBUG: board_modifier.py:107: Getting SW56 footprint position: (204787500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST56 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW55
+DEBUG: board_modifier.py:107: Getting SW55 footprint position: (185737500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST55 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW54
+DEBUG: board_modifier.py:107: Getting SW54 footprint position: (166687500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST54 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW53
+DEBUG: board_modifier.py:107: Getting SW53 footprint position: (147637500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST53 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW52
+DEBUG: board_modifier.py:107: Getting SW52 footprint position: (128587500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST52 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW51
+DEBUG: board_modifier.py:107: Getting SW51 footprint position: (109537500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST51 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW50
+DEBUG: board_modifier.py:107: Getting SW50 footprint position: (90487500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST50 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW49
+DEBUG: board_modifier.py:107: Getting SW49 footprint position: (71437500, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST49 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW48
+DEBUG: board_modifier.py:107: Getting SW48 footprint position: (45243750, 100012500)
+DEBUG: board_modifier.py:84: Searching for optional ST48 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW47
+DEBUG: board_modifier.py:107: Getting SW47 footprint position: (347662500, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST47 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW46
+DEBUG: board_modifier.py:107: Getting SW46 footprint position: (328612500, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST46 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW45
+DEBUG: board_modifier.py:107: Getting SW45 footprint position: (300037500, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST45 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW44
+DEBUG: board_modifier.py:107: Getting SW44 footprint position: (276225000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST44 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW43
+DEBUG: board_modifier.py:107: Getting SW43 footprint position: (257175000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST43 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW42
+DEBUG: board_modifier.py:107: Getting SW42 footprint position: (238125000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST42 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW41
+DEBUG: board_modifier.py:107: Getting SW41 footprint position: (219075000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST41 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW40
+DEBUG: board_modifier.py:107: Getting SW40 footprint position: (200025000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST40 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW39
+DEBUG: board_modifier.py:107: Getting SW39 footprint position: (180975000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST39 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW38
+DEBUG: board_modifier.py:107: Getting SW38 footprint position: (161925000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST38 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW37
+DEBUG: board_modifier.py:107: Getting SW37 footprint position: (142875000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST37 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW36
+DEBUG: board_modifier.py:107: Getting SW36 footprint position: (123825000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST36 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW35
+DEBUG: board_modifier.py:107: Getting SW35 footprint position: (104775000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST35 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW34
+DEBUG: board_modifier.py:107: Getting SW34 footprint position: (85725000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST34 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW33
+DEBUG: board_modifier.py:107: Getting SW33 footprint position: (66675000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST33 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW32
+DEBUG: board_modifier.py:107: Getting SW32 footprint position: (38100000, 80962500)
+DEBUG: board_modifier.py:84: Searching for optional ST32 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW31
+DEBUG: board_modifier.py:107: Getting SW31 footprint position: (347662500, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST31 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW30
+DEBUG: board_modifier.py:107: Getting SW30 footprint position: (328612500, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST30 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW29
+DEBUG: board_modifier.py:107: Getting SW29 footprint position: (295275000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST29 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW28
+DEBUG: board_modifier.py:107: Getting SW28 footprint position: (266700000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST28 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW27
+DEBUG: board_modifier.py:107: Getting SW27 footprint position: (247650000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST27 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW26
+DEBUG: board_modifier.py:107: Getting SW26 footprint position: (228600000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST26 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW25
+DEBUG: board_modifier.py:107: Getting SW25 footprint position: (209550000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST25 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW24
+DEBUG: board_modifier.py:107: Getting SW24 footprint position: (190500000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST24 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW23
+DEBUG: board_modifier.py:107: Getting SW23 footprint position: (171450000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST23 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW22
+DEBUG: board_modifier.py:107: Getting SW22 footprint position: (152400000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST22 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW21
+DEBUG: board_modifier.py:107: Getting SW21 footprint position: (133350000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST21 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW20
+DEBUG: board_modifier.py:107: Getting SW20 footprint position: (114300000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST20 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW19
+DEBUG: board_modifier.py:107: Getting SW19 footprint position: (95250000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST19 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW18
+DEBUG: board_modifier.py:107: Getting SW18 footprint position: (76200000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST18 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW17
+DEBUG: board_modifier.py:107: Getting SW17 footprint position: (57150000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST17 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW16
+DEBUG: board_modifier.py:107: Getting SW16 footprint position: (38100000, 61912500)
+DEBUG: board_modifier.py:84: Searching for optional ST16 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW15
+DEBUG: board_modifier.py:107: Getting SW15 footprint position: (347662500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST15 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW14
+DEBUG: board_modifier.py:107: Getting SW14 footprint position: (328612500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST14 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW13
+DEBUG: board_modifier.py:107: Getting SW13 footprint position: (280987500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST13 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW12
+DEBUG: board_modifier.py:107: Getting SW12 footprint position: (261937500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST12 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW11
+DEBUG: board_modifier.py:107: Getting SW11 footprint position: (242887500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST11 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW10
+DEBUG: board_modifier.py:107: Getting SW10 footprint position: (223837500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST10 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW9
+DEBUG: board_modifier.py:107: Getting SW9 footprint position: (200025000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST9 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW8
+DEBUG: board_modifier.py:107: Getting SW8 footprint position: (180975000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST8 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW7
+DEBUG: board_modifier.py:107: Getting SW7 footprint position: (161925000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST7 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW6
+DEBUG: board_modifier.py:107: Getting SW6 footprint position: (142875000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST6 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW5
+DEBUG: board_modifier.py:107: Getting SW5 footprint position: (119062500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST5 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW4
+DEBUG: board_modifier.py:107: Getting SW4 footprint position: (100012500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST4 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW3
+DEBUG: board_modifier.py:107: Getting SW3 footprint position: (80962500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST3 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW2
+DEBUG: board_modifier.py:107: Getting SW2 footprint position: (61912500, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST2 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+DEBUG: key_placer.py:887: Placing additional elements for SW1
+DEBUG: board_modifier.py:107: Getting SW1 footprint position: (38100000, 38100000)
+DEBUG: board_modifier.py:84: Searching for optional ST1 footprint in /home/sriram/Documents/customKeyboard_PCB/customKeyboard_PCB.kicad_pcb
+DEBUG: board_modifier.py:89: Footprint not found
+INFO: edge_generator.py:149: Running board edge generation around footprints with annotation matching 'SW{}' format

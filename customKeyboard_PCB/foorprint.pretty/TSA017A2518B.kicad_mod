@@ -1,0 +1,109 @@
+(footprint "TSA017A2518B"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 3 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "753b5113-111c-4640-bcca-31b96eee8e5c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "TSA017A2518B"
+		(at 0 4.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8bea819e-04ef-4227-bdff-29cfb2017fc8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f6dc0b21-93ac-4ebd-85a1-562d11ec9475")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a83c6121-d37a-4cef-a5ef-e3b106648de3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -3.05 -1.7)
+		(end 2.7 1.55)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f2cc3140-116d-49cc-b1a4-c78295d815a6")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 6 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "698f390e-f9f5-4580-8e3c-6e2fc4cfb61d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2.35 -1.15 90)
+		(size 0.95 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "2937820c-2432-4d7e-975e-4be6518fae23")
+	)
+	(pad "2" smd roundrect
+		(at 2 -1.15 90)
+		(size 0.95 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "b6ce07e1-53f8-44fc-aeb5-70154f405a16")
+	)
+	(pad "3" smd roundrect
+		(at -2.35 1 90)
+		(size 0.95 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "790a9078-ce9b-40fa-a24b-f77bdb1ba15e")
+	)
+	(pad "4" smd roundrect
+		(at 2 1 90)
+		(size 0.95 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "e7999769-9e81-435d-a9a7-2bbebf8b9534")
+	)
+	(embedded_fonts no)
+)
